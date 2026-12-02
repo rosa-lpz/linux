@@ -8,26 +8,47 @@ Package management commands are used to install, update, upgrade, and remove sof
 
 
 
-## Install Software
-
-**Command line**
-
-```cmd
-sudo apt install snap
-```
 
 
+## Check installed packages/software 
 
-**See the installed Software**
+### List installed packages
 
-```cmd
+```bash
 dpkg --list
 ```
 
 or
 
-```cmd
+```bash
 apt list --installed
+```
+
+### Specific package
+
+```bash
+apt list --installed | grep <package-name>
+```
+
+or
+
+```bash
+apt list --installed | grep <package-name>
+```
+
+### 
+
+**References**
+
+* https://www.geeksforgeeks.org/linux-unix/list-installed-packages-on-linux/
+* https://www.tecmint.com/check-package-installed-linux/
+
+## Install Software
+
+**Command line**
+
+```bash
+sudo apt install snap
 ```
 
 
@@ -35,13 +56,14 @@ apt list --installed
 ### APP images
 
 https://www.howtogeek.com/827849/how-to-use-appimages-on-linux/
-Example 1
+
+#### Example 1
 
 ```bash
 chmod +x FreeCAD-0.20.0-Linux-x86_64.AppImage
 ```
 
-Example 2
+#### Example 2
 
 ```bash
 $ chmod a+x Subsurface*.AppImage
@@ -126,7 +148,7 @@ echo "eval \"\$($(brew --prefix)/bin/brew shellenv)\"" >> ~/.bashrc
 
 ## Update & Upgrade Software
 
-```cmd
+```bash
 sudo apt update && sudo apt upgrade
 ```
 
@@ -156,4 +178,16 @@ sudo apt-get purge azuredatastudio
 sudo dpkg -r gifski
 ```
 
-# 
+
+
+# References
+
+* https://www.geeksforgeeks.org/linux-unix/list-installed-packages-on-linux/
+
+* https://www.tecmint.com/check-package-installed-linux/
+
+* https://www.howtogeek.com/827849/how-to-use-appimages-on-linux/
+
+* https://www.fosslinux.com/41461/how-to-install-deb-packages-on-ubuntu-linux-mint.htm
+
+  
