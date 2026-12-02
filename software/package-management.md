@@ -1,5 +1,19 @@
 # Package Management Commands
 
+* [Check installed packages/ software](#check-installed-packages-software)
+  * List installed packages
+  * Specific package
+* [Install packages/ software](#install-packages-software)
+  * APP images
+  * RPM Packages
+  * DEB Packages
+* [Update and upgrade packages/ software](#update-and-upgrade-packages-software)
+* [Uninstall packages/ software](#uninstall-packages-software)
+* [Software for package management in Linux](#software-for-package-management-in-linux)
+  * Homebrew
+
+## Introduction
+
 Package management commands are used to install, update, upgrade, and remove software packages. They ensure proper dependency handling and keep the system up to date.
 
 * apt
@@ -33,17 +47,17 @@ apt list --installed | grep <package-name>
 or
 
 ```bash
-apt list --installed | grep <package-name>
+dpkg -l | grep <package-name>
 ```
 
-### 
+
 
 **References**
 
 * https://www.geeksforgeeks.org/linux-unix/list-installed-packages-on-linux/
 * https://www.tecmint.com/check-package-installed-linux/
 
-## Install Software
+## Install packages/ software 
 
 **Command line**
 
@@ -146,7 +160,7 @@ echo "eval \"\$($(brew --prefix)/bin/brew shellenv)\"" >> ~/.bashrc
 
 
 
-## Update & Upgrade Software
+## Update and upgrade packages/ software
 
 ```bash
 sudo apt update && sudo apt upgrade
@@ -154,7 +168,7 @@ sudo apt update && sudo apt upgrade
 
 
 
-## Uninstall Software
+## Uninstall packages/ software
 
 ### Command Line
 
@@ -176,6 +190,52 @@ sudo apt-get purge azuredatastudio
 
 ```bash
 sudo dpkg -r gifski
+```
+
+
+
+## Software for package management in Linux
+
+### Homebrew
+
+**The Missing Package Manager for macOS (or Linux)**
+
+* Website: https://brew.sh/
+* Documentation: https://docs.brew.sh/Manpage
+
+
+Install
+
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+```bash
+==> Next steps:
+- Run these two commands in your terminal to add Homebrew to your PATH:
+    (echo; echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"') >> /home/rlz-98/.bashrc
+    eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+- Install Homebrew's dependencies if you have sudo access:
+    sudo apt-get install build-essential
+  For more information, see:
+    https://docs.brew.sh/Homebrew-on-Linux
+- We recommend that you install GCC:
+    brew install gcc
+- Run brew help to get started
+- Further documentation:
+    https://docs.brew.sh
+
+```
+
+
+
+Add Homebrew to the PATH:
+
+```bash
+~$ test -d ~/.linuxbrew && eval "$(~/.linuxbrew/bin/brew shellenv)"
+~$ test -d /home/linuxbrew/.linuxbrew && eval$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+echo "eval \"\$($(brew --prefix)/bin/brew shellenv)\"" >> ~/.bashrc
+
 ```
 
 

@@ -2,13 +2,46 @@
 Repository for linux knowledge base
 
 ## [Installation](installation/README.md)
+
 ## [Commands](commands/README.md)
+
 * [Install packages](commands/install-packages.md)
 ## [Users & Groups](users&groups/README.md)
+
 ## [Permissions](permissions/README.md)
+
 ## [Software](software/README.md)
+
+<details>
+  <summary>Click to expand</summary>
+
+* [Package management commands](software/package-management-commands.md)
+  * [Check installed packages/ software](software/package-management-commands.md#check-installed-packages-software)
+    * List installed packages
+    * Specific package
+  * [Install packages/ software](software/package-management-commands.md#install-packages-software)
+    * APP images
+    * RPM Packages
+    * DEB Packages
+  * [Update and upgrade packages/ software](software/package-management-commands.md#update-and-upgrade-packages-software)
+  * [Uninstall packages/ software](software/package-management-commands.md#uninstall-packages-software)
+  * [Software for package management in Linux](software/package-management-commands.md#software-for-package-management-in-linux)
+    * Homebrew
 * [Programming](software/programming/README.md)
+
+  * [Python](software/programming/python.md#python)
+    * [GitHub Desktop](software/programming/github-desktop.md#github-desktop)
+    * [PostgreSQL](software/programming/postgresql.md#postgresql)
+    * [PostgreSQL pgAdmin](software/programming/postgresql.md#postgresql-pgadmin)
+    * [Anaconda](software/programming/anaconda.md#anaconda)
+    * [Java](software/programming/java.md#java)
+
+</details>
+
+
+
 ## Distributions
+
 * Ubuntu
 * Debian
 * Linux Mint Debian Edition
