@@ -10,22 +10,22 @@ Repository for linux knowledge base
 
 ## [Permissions](permissions/README.md)
 
-## [Software](software/README.md)
+## [Packages / Software](software/README.md)
 
 <details>
   <summary>Click to expand</summary>
 
-* [Package management commands](software/package-management-commands.md)
-  * [Check installed packages/ software](software/package-management-commands.md#check-installed-packages-software)
+* [Package management commands](software/package-management.md)
+  * [Check installed packages/ software](software/package-management.md#check-installed-packages-software)
     * List installed packages
     * Specific package
-  * [Install packages/ software](software/package-management-commands.md#install-packages-software)
+  * [Install packages/ software](software/package-management.md#install-packages-software)
     * APP images
     * RPM Packages
     * DEB Packages
-  * [Update and upgrade packages/ software](software/package-management-commands.md#update-and-upgrade-packages-software)
-  * [Uninstall packages/ software](software/package-management-commands.md#uninstall-packages-software)
-  * [Software for package management in Linux](software/package-management-commands.md#software-for-package-management-in-linux)
+  * [Update and upgrade packages/ software](software/package-management.md#update-and-upgrade-packages-software)
+  * [Uninstall packages/ software](software/package-management.md#uninstall-packages-software)
+  * [Software for package management in Linux](software/package-management.md#software-for-package-management-in-linux)
     * Homebrew
 * [Programming](software/programming/README.md)
 

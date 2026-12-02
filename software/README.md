@@ -1,17 +1,17 @@
 # Content
 
-## [Package management commands](package-management-commands.md)
+## [Package management commands](package-management.md)
 
-* [Check installed packages/ software](#check-installed-packages-software)
+* [Check installed packages/ software](package-management.md#check-installed-packages-software)
   * List installed packages
   * Specific package
-* [Install packages/ software](#install-packages-software)
+* [Install packages/ software](package-management.md#install-packages-software)
   * APP images
   * RPM Packages
   * DEB Packages
-* [Update and upgrade packages/ software](#update-and-upgrade-packages-software)
-* [Uninstall packages/ software](#uninstall-packages-software)
-* [Software for package management in Linux](#software-for-package-management-in-linux)
+* [Update and upgrade packages/ software](package-management.md#update-and-upgrade-packages-software)
+* [Uninstall packages/ software](package-management.md#uninstall-packages-software)
+* [Software for package management in Linux](package-management.md#software-for-package-management-in-linux)
   * Homebrew
 
 ## [Programming](programming/README.md)
