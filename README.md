@@ -7,6 +7,7 @@ Repository for linux knowledge base
 
 <details>
   <summary>Click to expand</summary>
+
 * [File management](commands/file-management.md)
 * [Package/Software management](commands/package-management.md)
   * [Check installed packages/ software](commands/package-management.md#check-installed-packages-software)
