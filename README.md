@@ -1,8 +1,6 @@
 # Linux
 Repository for linux knowledge base
 
-## [Installation](installation/README.md)
-
 ## [Commands](commands/README.md)
 
 <details>
